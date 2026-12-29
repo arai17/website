@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aneesh Rai</title>
+<script>
+  // Sends old web addresses to the right place on the new site.
+  // Left: part of the old address. Right: where it goes now.
+  // Any other unknown address goes to the home page.
+  var moved = {
+    "/uploads/cv":                        "cv.pdf",
+    "/publication/group-size":            "https://pubsonline.informs.org/doi/epdf/10.1287/orsc.2020.14705",
+    "/publication/subgoals":              "subgoals.pdf",
+    "/publication/identity-statements":   "identity.pdf",
+    "/publication/isolated-choice-effect": "isolated-choice.pdf",
+    "/publication/bcfg-gym":              "megastudy.pdf"
+  };
+  var path = location.pathname.toLowerCase();
+  var home = location.hostname === "arai17.github.io" ? "/website/" : "/";
+  var target = home;
+  for (var old in moved) {
+    if (path.indexOf(old) !== -1) {
+      target = moved[old].indexOf("https://") === 0 ? moved[old] : home + moved[old];
+    }
+  }
+  if (path !== home) location.replace(target);
+</script>
+</head>
+<body>
+<p>This page has moved. <a href="https://aneesh-rai.com/">Go to Aneesh Rai's home page</a>.</p>
+</body>
+</html>
