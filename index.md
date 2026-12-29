@@ -14,7 +14,9 @@ University of Maryland<br>
 
 ## About Me
 
-I am an Assistant Professor of Management & Organization at the University of Maryland’s Robert H. Smith School of Business. I received my PhD in Operations, Information, and Decisions from the Wharton School of the University of Pennsylvania. My primary research stream focuses on people’s perceptions of demographic diversity at work, and the factors that influence people’s recognition of a lack of diversity. Using this knowledge, I also design interventions to modify selection processes in ways that promote greater diversity in organizations. My second stream of research examines ways to increase prosocial behavior and promote other forms of positive behavior change in organizationally relevant settings. I primarily study these topics by running large-scale field experiments.
+I am an Assistant Professor of Management & Organization at the University of Maryland’s Robert H. Smith School of Business. I received my PhD in Operations, Information, and Decisions from the Wharton School of the University of Pennsylvania.
+
+My primary research stream focuses on people’s perceptions of demographic diversity at work, and the factors that influence people’s recognition of a lack of diversity. Using this knowledge, I also design interventions to modify selection processes in ways that promote greater diversity in organizations. My second stream of research examines ways to increase prosocial behavior and promote other forms of positive behavior change in organizationally relevant settings. I primarily study these topics by running large-scale field experiments.
 
 \[[CV](cv.pdf)\] \[[Google Scholar](https://scholar.google.com/citations?user=byTZQe4AAAAJ&hl=en)\]
 
@@ -54,6 +56,6 @@ Kirgios, E.L., **Rai, A.**, Chang, E.H., & Milkman, K.L. (2022). When seeking he
 
 ## Team Science
 
-Mason, K.A., Okst, K., Green, D., Willer, R., Druckman, J., ..., **Rai, A.**, ..., & Vlasceanu, M. (2026). A megastudy of behavioral interventions to increase voter registration ahead of the 2024 U.S. presidential election. *(Revise and Resubmit at Nature Human Behaviour)*
+Mason, K.A., Okst, K., Green, D., Willer, R., Druckman, J., ..., **Rai, A.**, ..., & Vlasceanu, M. A megastudy of behavioral interventions to increase voter registration ahead of the 2024 U.S. presidential election. *(Revise and Resubmit at Nature Human Behaviour)*
 
 Milkman, K.L., Gromet, D., Ho, H., Kay, J., Lee, T., ..., **Rai, A.**, ..., & Duckworth, A.L. (2021). Megastudies improve the impact of applied behavioural science. *Nature, 600*(7889), 478–483. \[[pdf](megastudy.pdf)\]
