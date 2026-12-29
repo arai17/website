@@ -35,11 +35,11 @@ Reiff, J., Rai, A., Xu, Z., Rowen, L., Sokolow, M., Zimand, P., Ludmir, J., & Ne
 
 ## Publications
 
-Cervantez, J.A., Pink, S.L., Chang, L.W., Rai, A., & Milkman, K.L. (2026). Does feedback enhance diversity in selection decisions? *Management Science*.
+Cervantez, J.A., Pink, S.L., Chang, L.W., Rai, A., & Milkman, K.L. (2026). Does feedback enhance diversity in selection decisions? *Management Science*. \[[pdf](https://pubsonline.informs.org/doi/epdf/10.1287/mnsc.2025.01479)\]
 
-Rai, A., Kirgios, E.L., Lucas, B.J., & Milkman, K.L. (2026). Setting higher referral targets increases the number of women recommended: Evidence from the field and lab. *Journal of Applied Psychology, 111*(11), 1505–1521.
+Rai, A., Kirgios, E.L., Lucas, B.J., & Milkman, K.L. (2026). Setting higher referral targets increases the number of women recommended: Evidence from the field and lab. *Journal of Applied Psychology, 111*(11), 1505–1521. \[[pdf](referral-targets.pdf)\]
 
-Rai, A., Chang, E.H., Kirgios, E.L., & Milkman, K.L. (2024). Group size and its impact on diversity-related perceptions and hiring decisions in homogeneous groups. *Organization Science, 35*(6), 1990–2015. \[[pdf](group-size.pdf)\]
+Rai, A., Chang, E.H., Kirgios, E.L., & Milkman, K.L. (2024). Group size and its impact on diversity-related perceptions and hiring decisions in homogeneous groups. *Organization Science, 35*(6), 1990–2015. \[[pdf](https://pubsonline.informs.org/doi/epdf/10.1287/orsc.2020.14705)\]
 
 Rai, A., Sharif, M.A., Chang, E.H., Milkman, K.L., & Duckworth, A.L. (2023). A field experiment on subgoal framing to boost volunteering: The tradeoff between goal granularity and flexibility. *Journal of Applied Psychology, 108*(4), 621–634. \[[pdf](subgoals.pdf)\]
 
