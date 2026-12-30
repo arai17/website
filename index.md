@@ -48,7 +48,7 @@ Kirgios, E.L., **Rai, A.**, Chang, E.H., & Milkman, K.L. (2022). When seeking he
 
 <sup>†</sup>Mandel, G.H., Kirgios, E.L., **Rai, A.**, & Chang, E.H. “Pay-It-Forward or Help Someone Else? Upstream Reciprocity Can Boost Donations to Nonprofits.” *(Revise and Resubmit at Journal of Marketing Research)*
 
-<sup>†</sup>He, Z.Z., & **Rai, A.** “Beyond Appreciation: Returning Compliments Enhances Social Perceptions and Motivates Prosocial Behavior.” *((Revise and Resubmit at Organizational Behavior and Human Decision Processes))*
+<sup>†</sup>He, Z.Z., & **Rai, A.** “Beyond Appreciation: Returning Compliments Enhances Social Perceptions and Motivates Prosocial Behavior.” *(Revise and Resubmit at Organizational Behavior and Human Decision Processes)*
 
 **Rai, A.**, & Kirgios, E.L. “Insider versus Outsider Perceptions of Group Diversity.” *(Reject and Resubmit)*
 
